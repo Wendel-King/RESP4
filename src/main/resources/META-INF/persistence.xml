@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<persistence xmlns="https://jakarta.ee/xml/ns/persistence" 
+            xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
+            version="3.0" 
+            xsi:schemaLocation="https://jakarta.ee/xml/ns/persistence https://jakarta.ee/xml/ns/persistence/persistence_3_0.xsd">
+            <persistence-unit name="RESP">
+                <class>br.com.senac.resp2.Loginn</class>
+                <class>br.com.senac.resp2.Professor</class>
+                <class>br.com.senac.resp2.Estudante</class>
+                <class>br.com.senac.resp2.Cursos</class>
+                <class>br.com.senac.resp2.Turmas</class>
+                <properties>
+              <property name="jakarta.persistence.jdbc.driver" value="com.mysql.cj.jdbc.Driver" />
+              <property name="jakarta.persistence.jdbc.url" value="jdbc:mysql://localhost/resp" />
+              <property name="jakarta.persistence.jdbc.user" value="root" />
+              <property name="jakarta.persistence.jdbc.password" value="W280209f*" />
+              
+        
+        </properties>
+      </persistence-unit>
+    </persistence>
+
